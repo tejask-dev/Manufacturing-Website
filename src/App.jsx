@@ -67,7 +67,7 @@ const skills = [
 
 const projects = [
   {
-    title: 'CNC Heart Project',
+    title: 'CNC Project Beginner',
     tag: 'Design to cut',
     image: image('cnc-heart-finished.jpg'),
     text: 'This project connected digital design with real machining. I learned how setup, stock preparation, and patience affect the final piece.',
